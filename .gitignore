@@ -1,0 +1,39 @@
+# ───────────────────────────────────────────────
+#  FixIt — Git Ignore
+# ───────────────────────────────────────────────
+
+# ── Spring Boot / Maven ──────────────────────
+marketplace-backend/target/
+marketplace-backend/*.log
+marketplace-backend/backend_logs.txt
+
+# ── Flutter / Dart ───────────────────────────
+marketplace-app/build/
+marketplace-app/.dart_tool/
+marketplace-app/.flutter-plugins
+marketplace-app/.flutter-plugins-dependencies
+marketplace-app/.packages
+# pubspec.lock is intentionally committed — ensures reproducible Flutter builds
+marketplace-app/*.log
+marketplace-app/frontend_logs.txt
+marketplace-app/flutter_01.log
+
+# ── Runtime artifacts ────────────────────────
+.backend.pid
+*.pid
+
+# ── macOS ────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── IDE ──────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# ── Environment / Secrets ────────────────────
+.env
+.env.*
+*.secret
